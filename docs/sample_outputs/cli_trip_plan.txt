@@ -1,0 +1,131 @@
+
+==========================================================================
+                            SMART LIFE PLANNER                            
+==========================================================================
+              Pakistan Trip Planner & Monthly Budget Manager              
+                         2026-12-02  07:44  (PKT)                         
+
+==========================================================================
+                                MAIN MENU                                 
+==========================================================================
+  1. Pakistan Trip Planner
+  2. Monthly Budget Manager
+  3. View Previous Reports
+  4. Developer Information
+  5. Exit
+Choose an option (1-5): 
+==========================================================================
+                          PAKISTAN TRIP PLANNER                           
+==========================================================================
+  1. Plan a new trip
+  2. Find affordable destinations
+  3. View current plan and itinerary
+  4. Modify current trip (review / confirm / cancel)
+  5. Saved trips
+  6. Generate PDF for the confirmed trip
+  0. Back to main menu
+Choose an option (0-6): 
+Type 'cancel' at any prompt to abandon this form.
+Available budget in PKR: Number of travellers: Destination type:
+  1. Mountains
+  2. Historical Places
+  3. Lakes & Nature
+  4. Any
+Choose destination type [Any]: Destinations: Murree, Nathiagali, Swat, Kalam, Hunza, Skardu, Naran, Lahore, Islamabad, Multan, Taxila
+Destination (press Enter for affordable suggestions): Departure cities: Lahore, Islamabad, Rawalpindi, Peshawar, Sialkot, Faisalabad, Multan, Karachi, Quetta
+Departure city [Lahore]: Number of days: Number of nights (0-5): Travel category:
+  1. Budget
+  2. Standard
+  3. Premium
+Choose travel category [Standard]: Transportation preference (Auto, Bus, Private Car, Flight) [Auto]: Accommodation preference (Auto, Guest House, Standard Hotel, Premium Hotel) [Auto]: 
+==========================================================================
+                             TRIP PLAN: HUNZA                             
+==========================================================================
+  Plan ID: TRIP-20261202-074446-83DB02   Status: DRAFT (not confirmed)   Revision: 1
+  From Lahore | 4 traveller(s) | 5 day(s) / 4 night(s) | Standard | Private Car | Standard Hotel
+
+  Cost item                                    Amount
+  --------------------------------------  -----------
+  Transportation                           PKR 96,000
+  Accommodation (2 room(s) x 4 night(s))  PKR 112,000
+  Food                                     PKR 70,000
+  Activities                               PKR 22,000
+  Miscellaneous                            PKR 12,000
+  Subtotal                                PKR 312,000
+  Emergency allowance (10%)                PKR 31,200
+  TOTAL ESTIMATED COST                    PKR 343,200
+  Cost per person                          PKR 85,800
+  Available budget                        PKR 150,000
+  Shortage                                PKR 193,200
+  Note: 2 rooms are needed because each room holds 2 travellers.
+
+  FEASIBILITY: OVER BUDGET
+  The estimated cost PKR 343,200 is PKR 193,200 more than your budget of PKR 150,000. The biggest cost drivers are Accommodation (PKR 112,000, 32.6%) and Transportation (PKR 96,000, 28.0%).
+  (All costs are rough planning ESTIMATES in PKR, not guaranteed market prices. Real prices change with season, availability, fuel costs and negotiation. Always confirm current prices before booking.)
+
+==========================================================================
+                     HOW TO MAKE THIS TRIP AFFORDABLE                     
+==========================================================================
+1. INCREASE BUDGET: you need at least PKR 343,200 (an extra PKR 193,200).
+2. REDUCE TRAVELLERS: up to 1 traveller(s) can go (total PKR 116,600, PKR 33,400 left).
+3. REDUCE DURATION: 1 day(s)/0 night(s) fits (total PKR 147,840, PKR 2,160 left).
+4. CHANGE DESTINATION: no destination fits this budget with the same group and duration.
+5. ADJUST PREFERENCES: 0 cheaper combination(s) of travel category, transport and stay fit the budget.
+
+6. TOP RANKED AFFORDABLE ALTERNATIVES
+  #  Option                                              Total   Left over  Score
+  -  --------------------------------------------  -----------  ----------  -----
+  1  Reduce travellers from 4 to 1                 PKR 116,600  PKR 33,400   0.73
+  2  Shorten the trip from 5 days/4 nights to 1 d  PKR 147,840   PKR 2,160   0.66
+
+  DAY-WISE ITINERARY
+  Day 1: Departure and arrival in Hunza
+      - Morning: depart from Lahore by Private Car
+      - Travel to Hunza (Gilgit-Baltistan)
+      - Check in at Standard Hotel
+      - Afternoon sightseeing: Baltit Fort
+      Stay: Night 1: Standard Hotel
+  Day 2: Sightseeing in Hunza
+      - Sightseeing: Altit Fort
+      - Activity: Attabad Lake boating
+      - Sightseeing: Eagle's Nest viewpoint
+      Stay: Night 2: Standard Hotel
+  Day 3: Sightseeing in Hunza
+      - Sightseeing: Attabad Lake
+      - Activity: Passu suspension bridge walk
+      - Sightseeing: Passu Cones
+      Stay: Night 3: Standard Hotel
+  Day 4: Sightseeing in Hunza
+      - Sightseeing: Karakoram Highway
+      - Activity: Local apricot and walnut market visit
+      - Sightseeing: Baltit Fort
+      Stay: Night 4: Standard Hotel
+  Day 5: Final day and return to Lahore
+      - Check out from Standard Hotel
+      - Morning sightseeing: Altit Fort
+      - Activity: Sunrise at Eagle's Nest
+      - Return journey to Lahore by Private Car
+      Stay: No overnight stay
+
+==========================================================================
+                                WHAT NEXT?                                
+==========================================================================
+  1. Confirm and save this plan
+  2. Modify this plan
+  3. Show itinerary again
+  4. Cancel (discard this plan)
+Choose an option (1-4):   ! Please enter a number from the menu.
+Choose an option (1-4):   Plan discarded. Nothing was saved.
+
+==========================================================================
+                          PAKISTAN TRIP PLANNER                           
+==========================================================================
+  1. Plan a new trip
+  2. Find affordable destinations
+  3. View current plan and itinerary
+  4. Modify current trip (review / confirm / cancel)
+  5. Saved trips
+  6. Generate PDF for the confirmed trip
+  0. Back to main menu
+Choose an option (0-6): 
+Input closed. Exiting Smart Life Planner. Unconfirmed trip changes were not saved.

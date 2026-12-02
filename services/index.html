@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Life Planner - Project Preview</title>
+  <meta name="description" content="Showcase of Smart Life Planner: a Python Pakistan Trip Planner and Monthly Budget Manager.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top"><span>SLP</span> Smart Life Planner</a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  <nav id="menu">
+    <a href="#problem">Problem</a><a href="#features">Features</a><a href="#trip">Trip Planner</a><a href="#budget">Budget Manager</a>
+    <a href="#architecture">Architecture</a><a href="#uml">UML</a><a href="#screenshots">Screenshots</a><a href="#tech">Technologies</a><a href="#author">Author</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Python &middot; OOP &middot; Pytest &middot; ReportLab</p>
+        <h1>Smart Life Planner</h1>
+        <p class="lead">Plan an affordable trip within Pakistan and run your monthly household or personal budget &mdash; with calculated alternatives when a plan is too expensive, savings and overspending analysis, and professional PDF reports.</p>
+        <div class="cta">
+          <a class="btn" href="#screenshots">See the application</a>
+          <a class="btn ghost" href="#repo">Get the code</a>
+        </div>
+        <ul class="stats">
+          <li><strong>2</strong><span>integrated modules</span></li>
+          <li><strong>453</strong><span>automated tests passing</span></li>
+          <li><strong>8</strong><span>UML / SVG diagrams</span></li>
+          <li><strong>2</strong><span>interfaces: console &amp; web dashboard</span></li>
+        </ul>
+      </div>
+      <figure class="hero-shot"><img src="docs/screenshots/trip_results.png" alt="Trip feasibility results screen of the running application" loading="eager"></figure>
+    </div>
+  </section>
+
+  <section id="intro" class="wrap">
+    <h2>Introduction</h2>
+    <p>Smart Life Planner is a university project that combines two everyday tools in one Python application: a <strong>Pakistan Trip Planner</strong> and a <strong>Monthly Budget Manager</strong>. Every figure on screen and in the PDF reports comes from the same tested calculation code &mdash; nothing is hard-coded.</p>
+    <p class="note">This page is a <strong>project showcase</strong>. It is a static page; it is not the running Python application or a live backend. To use the app, follow the installation steps in the README.</p>
+  </section>
+
+  <section id="problem" class="wrap two">
+    <div class="card"><h3>Problem 1 &mdash; unaffordable trips</h3><p>People struggle to estimate travel costs, compare destinations and find out <em>why</em> a plan is too expensive, let alone what would make it affordable.</p></div>
+    <div class="card"><h3>Problem 2 &mdash; unclear monthly money</h3><p>Household and personal expenses are scattered. It is hard to see planned versus actual spending, savings and which categories are overspent.</p></div>
+  </section>
+
+  <section id="objectives" class="wrap">
+    <h2>Project objectives</h2>
+    <ul class="check">
+      <li>Calculate realistic trip costs from transport, rooms, food, activities and an emergency allowance.</li>
+      <li>Classify every plan as Within Budget, Exactly Within Budget or Over Budget.</li>
+      <li>Compute alternatives dynamically &mdash; only options whose full recalculated cost fits the budget are recommended.</li>
+      <li>Let users modify a trip and review, confirm or cancel changes without losing the confirmed plan.</li>
+      <li>Track planned versus actual monthly spending, savings and overspending.</li>
+      <li>Save records as JSON and produce PDF reports only after confirmation.</li>
+      <li>Prove behaviour with an automated Pytest suite, including boundary cases.</li>
+    </ul>
+  </section>
+
+  <section id="features" class="wrap">
+    <h2>Main features</h2>
+    <div class="grid3">
+      <div class="card"><h3>Accurate calculations</h3><p>Rooms = ceil(travellers &divide; capacity). Zero-night trips have zero accommodation. Budget&nbsp;=&nbsp;cost is "Exactly Within Budget".</p></div>
+      <div class="card"><h3>Intelligent optimisation</h3><p>Increase budget, reduce travellers, shorten the trip, change destination, adjust preferences &mdash; then rank by a weighted score.</p></div>
+      <div class="card"><h3>Safe modification</h3><p>Changes stay a draft until confirmed. Cancelling never overwrites the previous confirmed plan.</p></div>
+      <div class="card"><h3>Day-wise itinerary</h3><p>Generated from the real number of days and nights, including departure and return.</p></div>
+      <div class="card"><h3>Budget CRUD</h3><p>Home &amp; Kitchen and Personal Finance budgets, custom categories, expenses with IDs, dates and descriptions.</p></div>
+      <div class="card"><h3>Professional PDFs</h3><p>ReportLab reports with PKR tables, unique report IDs, page numbers and a developer footer on every page.</p></div>
+    </div>
+  </section>
+
+  <section id="trip" class="wrap split">
+    <div>
+      <h2>Module 1 &mdash; Pakistan Trip Planner</h2>
+      <ol class="steps">
+        <li>Enter budget, travellers, destination (or type), departure city, days, nights, category and preferences.</li>
+        <li>The calculator prices transport, rooms, food, activities, miscellaneous and emergency allowance.</li>
+        <li>The feasibility checker classifies the plan and explains any shortage.</li>
+        <li>If over budget, the optimiser re-prices every alternative and ranks the ones that fit.</li>
+        <li>Modify, review the before/after difference, then confirm or cancel.</li>
+        <li>Confirmed plans are saved and can be exported to PDF.</li>
+      </ol>
+      <p class="note">All destination costs are <strong>estimates</strong>, not guaranteed market prices.</p>
+    </div>
+    <figure><img src="docs/screenshots/recommendations.png" alt="Ranked affordable alternatives for an over-budget trip" loading="lazy"></figure>
+  </section>
+
+  <section id="budget" class="wrap split reverse">
+    <div>
+      <h2>Module 2 &mdash; Monthly Budget Manager</h2>
+      <ol class="steps">
+        <li>Create a monthly budget and choose Home &amp; Kitchen or Personal Finance.</li>
+        <li>Set planned amounts; add, rename or remove categories, including custom ones.</li>
+        <li>Record, update and delete actual expenses.</li>
+        <li>See planned versus actual, remaining balance, savings and savings percentage.</li>
+        <li>Overspent categories and any unallocated amount are highlighted.</li>
+        <li>Confirm the month to generate a Monthly Financial Report PDF.</li>
+      </ol>
+    </div>
+    <figure><img src="docs/screenshots/expense_analysis.png" alt="Budget analysis with planned versus actual bars" loading="lazy"></figure>
+  </section>
+
+  <section id="architecture" class="wrap">
+    <h2>System architecture</h2>
+    <p>A layered design keeps responsibilities separate: UI &rarr; facade &rarr; services &rarr; models, with storage and validation in utilities.</p>
+    <figure class="diagram"><img src="docs/diagrams/system_architecture.svg" alt="System architecture diagram" loading="lazy"></figure>
+  </section>
+
+  <section id="uml" class="wrap">
+    <h2>UML diagrams</h2>
+    <div class="tabs" role="tablist" id="uml-tabs"></div>
+    <figure class="diagram"><img id="uml-img" src="docs/diagrams/use_case_diagram.svg" alt="Use case diagram"></figure>
+  </section>
+
+  <section id="screenshots" class="wrap">
+    <h2>Application screenshots</h2>
+    <p>Captured from the real running application (click to enlarge).</p>
+    <div class="gallery" id="gallery">
+      <figure><img src="docs/screenshots/dashboard.png" alt="Main dashboard" loading="lazy"><figcaption>Main dashboard</figcaption></figure>
+      <figure><img src="docs/screenshots/trip_planner.png" alt="Trip planner input" loading="lazy"><figcaption>Trip planner input</figcaption></figure>
+      <figure><img src="docs/screenshots/destination_selection.png" alt="Destination selection" loading="lazy"><figcaption>Destination selection</figcaption></figure>
+      <figure><img src="docs/screenshots/trip_cost_breakdown.png" alt="Cost breakdown" loading="lazy"><figcaption>Trip cost breakdown</figcaption></figure>
+      <figure><img src="docs/screenshots/trip_results.png" alt="Feasibility results" loading="lazy"><figcaption>Feasibility results</figcaption></figure>
+      <figure><img src="docs/screenshots/recommendations.png" alt="Alternative recommendations" loading="lazy"><figcaption>Alternative recommendations</figcaption></figure>
+      <figure><img src="docs/screenshots/itinerary.png" alt="Itinerary" loading="lazy"><figcaption>Day-wise itinerary</figcaption></figure>
+      <figure><img src="docs/screenshots/trip_modification.png" alt="Trip modification review" loading="lazy"><figcaption>Dynamic trip modification</figcaption></figure>
+      <figure><img src="docs/screenshots/budget_manager.png" alt="Budget dashboard" loading="lazy"><figcaption>Monthly budget dashboard</figcaption></figure>
+      <figure><img src="docs/screenshots/expense_management.png" alt="Expense history" loading="lazy"><figcaption>Expense management</figcaption></figure>
+      <figure><img src="docs/screenshots/overspending_analysis.png" alt="Overspending analysis" loading="lazy"><figcaption>Overspending analysis</figcaption></figure>
+      <figure><img src="docs/screenshots/savings_overview.png" alt="Savings overview" loading="lazy"><figcaption>Savings overview</figcaption></figure>
+      <figure><img src="docs/screenshots/trip_report.png" alt="Trip PDF page 1" loading="lazy"><figcaption>Generated trip PDF</figcaption></figure>
+      <figure><img src="docs/screenshots/budget_report.png" alt="Budget PDF page 1" loading="lazy"><figcaption>Generated monthly PDF</figcaption></figure>
+      <figure><img src="docs/screenshots/pytest_results.png" alt="Pytest results" loading="lazy"><figcaption>Pytest run</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="tech" class="wrap">
+    <h2>Technologies used</h2>
+    <div class="chips"><span>Python 3.10+</span><span>OOP</span><span>collections (Counter, defaultdict, deque, namedtuple)</span><span>JSON persistence</span><span>ReportLab</span><span>Pytest</span><span>http.server + HTML/CSS/JS dashboard</span><span>Git &amp; GitHub</span></div>
+  </section>
+
+  <section id="author" class="wrap two">
+    <div class="card"><h2>Author</h2>
+      <p><strong>Muhammad Arslan</strong><br>Software Engineering, GCUF Sahiwal campus</p>
+      <p>Email: <a href="mailto:muhammadarslan0738@gmail.com">muhammadarslan0738@gmail.com</a><br>GitHub username: <code>muhammadarslan61029</code></p></div>
+    <div class="card" id="repo"><h2>Repository</h2>
+      <p>Repository name: <code>python-smart-life-planner</code></p>
+      <p class="muted">The repository link will be added here once the repository is published under your GitHub account. Nothing has been pushed or deployed yet.</p></div>
+  </section>
+</main>
+
+<footer><div class="wrap">Smart Life Planner &middot; University project showcase &middot; Costs shown in the app are estimates, not guaranteed prices.</div></footer>
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close">&times;</button><img alt=""></div>
+<script src="js/script.js"></script>
+</body>
+</html>

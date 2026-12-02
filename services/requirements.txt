@@ -1,0 +1,4 @@
+pytest
+reportlab
+# Used only by the PDF tests to read text back out of generated PDFs
+pypdf

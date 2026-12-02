@@ -1,0 +1,284 @@
+
+==========================================================================
+                            SMART LIFE PLANNER                            
+==========================================================================
+              Pakistan Trip Planner & Monthly Budget Manager              
+                         2026-12-02  07:44  (PKT)                         
+
+==========================================================================
+                                MAIN MENU                                 
+==========================================================================
+  1. Pakistan Trip Planner
+  2. Monthly Budget Manager
+  3. View Previous Reports
+  4. Developer Information
+  5. Exit
+Choose an option (1-5): 
+==========================================================================
+             MONTHLY BUDGET MANAGER  (current: none selected)             
+==========================================================================
+  1. Create a monthly budget
+  2. Select a budget
+  3. Manage categories and planned amounts
+  4. Add an expense
+  5. Update an expense
+  6. Delete an expense
+  7. View expenses
+  8. Financial analysis, savings and overspending
+  9. Confirm budget and generate PDF
+  10. View all budgets
+  0. Back to main menu
+Choose an option (0-10): 
+Type 'cancel' at any prompt to abandon this form.
+Budget month (YYYY-MM) [2026-12]: Budget type:
+  1. Home & Kitchen
+  2. Personal Finance
+Choose budget type: Total monthly available amount (PKR): 
+  Created Home & Kitchen budget for 2026-12 with 11 categories.
+Set planned amounts now? (y/n) [y]: 
+==========================================================================
+         MONTHLY BUDGET MANAGER  (current: 2026-12-home-kitchen)          
+==========================================================================
+  1. Create a monthly budget
+  2. Select a budget
+  3. Manage categories and planned amounts
+  4. Add an expense
+  5. Update an expense
+  6. Delete an expense
+  7. View expenses
+  8. Financial analysis, savings and overspending
+  9. Confirm budget and generate PDF
+  10. View all budgets
+  0. Back to main menu
+Choose an option (0-10): 
+==========================================================================
+                                CATEGORIES                                
+==========================================================================
+  1. View categories
+  2. Add a custom category
+  3. Set planned amount
+  4. Rename a category
+  5. Remove a category
+  0. Back
+Choose an option (0-5):   1. Grocery
+  2. Electricity
+  3. Gas
+  4. Water
+  5. Internet
+  6. Rent
+  7. Kitchen supplies
+  8. Medical expenses
+  9. Transportation
+  10. Emergency savings
+  11. Other expenses
+Category: Planned amount:   Planned amount updated.
+
+==========================================================================
+                                CATEGORIES                                
+==========================================================================
+  1. View categories
+  2. Add a custom category
+  3. Set planned amount
+  4. Rename a category
+  5. Remove a category
+  0. Back
+Choose an option (0-5):   1. Grocery
+  2. Electricity
+  3. Gas
+  4. Water
+  5. Internet
+  6. Rent
+  7. Kitchen supplies
+  8. Medical expenses
+  9. Transportation
+  10. Emergency savings
+  11. Other expenses
+Category: Planned amount:   Planned amount updated.
+
+==========================================================================
+                                CATEGORIES                                
+==========================================================================
+  1. View categories
+  2. Add a custom category
+  3. Set planned amount
+  4. Rename a category
+  5. Remove a category
+  0. Back
+Choose an option (0-5):   1. Grocery
+  2. Electricity
+  3. Gas
+  4. Water
+  5. Internet
+  6. Rent
+  7. Kitchen supplies
+  8. Medical expenses
+  9. Transportation
+  10. Emergency savings
+  11. Other expenses
+Category: Planned amount:   Planned amount updated.
+
+==========================================================================
+                                CATEGORIES                                
+==========================================================================
+  1. View categories
+  2. Add a custom category
+  3. Set planned amount
+  4. Rename a category
+  5. Remove a category
+  0. Back
+Choose an option (0-5): 
+==========================================================================
+         MONTHLY BUDGET MANAGER  (current: 2026-12-home-kitchen)          
+==========================================================================
+  1. Create a monthly budget
+  2. Select a budget
+  3. Manage categories and planned amounts
+  4. Add an expense
+  5. Update an expense
+  6. Delete an expense
+  7. View expenses
+  8. Financial analysis, savings and overspending
+  9. Confirm budget and generate PDF
+  10. View all budgets
+  0. Back to main menu
+Choose an option (0-10): 
+Type 'cancel' at any prompt to abandon this form.
+Expense amount (PKR):   1. Grocery
+  2. Electricity
+  3. Gas
+  4. Water
+  5. Internet
+  6. Rent
+  7. Kitchen supplies
+  8. Medical expenses
+  9. Transportation
+  10. Emergency savings
+  11. Other expenses
+Category: Description: Date (YYYY-MM-DD) [2026-12-02]:   Recorded EXP-0001: PKR 38,500 in Grocery.
+  Warning: 'Grocery' is over its planned amount by PKR 3,500.
+
+==========================================================================
+         MONTHLY BUDGET MANAGER  (current: 2026-12-home-kitchen)          
+==========================================================================
+  1. Create a monthly budget
+  2. Select a budget
+  3. Manage categories and planned amounts
+  4. Add an expense
+  5. Update an expense
+  6. Delete an expense
+  7. View expenses
+  8. Financial analysis, savings and overspending
+  9. Confirm budget and generate PDF
+  10. View all budgets
+  0. Back to main menu
+Choose an option (0-10): 
+Type 'cancel' at any prompt to abandon this form.
+Expense amount (PKR):   1. Grocery
+  2. Electricity
+  3. Gas
+  4. Water
+  5. Internet
+  6. Rent
+  7. Kitchen supplies
+  8. Medical expenses
+  9. Transportation
+  10. Emergency savings
+  11. Other expenses
+Category: Description: Date (YYYY-MM-DD) [2026-12-02]:   Recorded EXP-0002: PKR 40,000 in Rent.
+
+==========================================================================
+         MONTHLY BUDGET MANAGER  (current: 2026-12-home-kitchen)          
+==========================================================================
+  1. Create a monthly budget
+  2. Select a budget
+  3. Manage categories and planned amounts
+  4. Add an expense
+  5. Update an expense
+  6. Delete an expense
+  7. View expenses
+  8. Financial analysis, savings and overspending
+  9. Confirm budget and generate PDF
+  10. View all budgets
+  0. Back to main menu
+Choose an option (0-10): 
+Type 'cancel' at any prompt to abandon this form.
+Expense amount (PKR):   1. Grocery
+  2. Electricity
+  3. Gas
+  4. Water
+  5. Internet
+  6. Rent
+  7. Kitchen supplies
+  8. Medical expenses
+  9. Transportation
+  10. Emergency savings
+  11. Other expenses
+Category: Description: Date (YYYY-MM-DD) [2026-12-02]:   Recorded EXP-0003: PKR 14,200 in Electricity.
+  Warning: 'Electricity' is over its planned amount by PKR 2,200.
+
+==========================================================================
+         MONTHLY BUDGET MANAGER  (current: 2026-12-home-kitchen)          
+==========================================================================
+  1. Create a monthly budget
+  2. Select a budget
+  3. Manage categories and planned amounts
+  4. Add an expense
+  5. Update an expense
+  6. Delete an expense
+  7. View expenses
+  8. Financial analysis, savings and overspending
+  9. Confirm budget and generate PDF
+  10. View all budgets
+  0. Back to main menu
+Choose an option (0-10): 
+==========================================================================
+                         HOME & KITCHEN - 2026-12                         
+==========================================================================
+  Category              Planned      Actual  Difference  Status     
+  -----------------  ----------  ----------  ----------  -----------
+  Grocery            PKR 35,000  PKR 38,500  -PKR 3,500  Over budget
+  Electricity        PKR 12,000  PKR 14,200  -PKR 2,200  Over budget
+  Gas                     PKR 0       PKR 0       PKR 0  Not used   
+  Water                   PKR 0       PKR 0       PKR 0  Not used   
+  Internet                PKR 0       PKR 0       PKR 0  Not used   
+  Rent               PKR 40,000  PKR 40,000       PKR 0  On budget  
+  Kitchen supplies        PKR 0       PKR 0       PKR 0  Not used   
+  Medical expenses        PKR 0       PKR 0       PKR 0  Not used   
+  Transportation          PKR 0       PKR 0       PKR 0  Not used   
+  Emergency savings       PKR 0       PKR 0       PKR 0  Not used   
+  Other expenses          PKR 0       PKR 0       PKR 0  Not used   
+
+  Total available         PKR 120,000
+  Total planned            PKR 87,000
+  Total actual             PKR 92,700
+  Remaining balance        PKR 27,300
+  Unallocated              PKR 33,000
+  Savings                  PKR 27,300
+  Savings percentage           22.75%
+  Overspent categories: Grocery (+PKR 3,500), Electricity (+PKR 2,200)
+
+==========================================================================
+         MONTHLY BUDGET MANAGER  (current: 2026-12-home-kitchen)          
+==========================================================================
+  1. Create a monthly budget
+  2. Select a budget
+  3. Manage categories and planned amounts
+  4. Add an expense
+  5. Update an expense
+  6. Delete an expense
+  7. View expenses
+  8. Financial analysis, savings and overspending
+  9. Confirm budget and generate PDF
+  10. View all budgets
+  0. Back to main menu
+Choose an option (0-10): 
+==========================================================================
+                                MAIN MENU                                 
+==========================================================================
+  1. Pakistan Trip Planner
+  2. Monthly Budget Manager
+  3. View Previous Reports
+  4. Developer Information
+  5. Exit
+Choose an option (1-5): 
+Thank you for using Smart Life Planner. Goodbye!

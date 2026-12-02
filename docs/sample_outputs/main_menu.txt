@@ -1,0 +1,34 @@
+
+==========================================================================
+                            SMART LIFE PLANNER                            
+==========================================================================
+              Pakistan Trip Planner & Monthly Budget Manager              
+                         2026-12-02  07:44  (PKT)                         
+
+==========================================================================
+                                MAIN MENU                                 
+==========================================================================
+  1. Pakistan Trip Planner
+  2. Monthly Budget Manager
+  3. View Previous Reports
+  4. Developer Information
+  5. Exit
+Choose an option (1-5): 
+==========================================================================
+                          DEVELOPER INFORMATION                           
+==========================================================================
+  Name:    Muhammad Arslan
+  GitHub:  muhammadarslan61029
+  Email:   muhammadarslan0738@gmail.com
+
+==========================================================================
+                                MAIN MENU                                 
+==========================================================================
+  1. Pakistan Trip Planner
+  2. Monthly Budget Manager
+  3. View Previous Reports
+  4. Developer Information
+  5. Exit
+Choose an option (1-5):   ! Invalid option 9. Choose a number from 1 to 5.
+Choose an option (1-5): 
+Thank you for using Smart Life Planner. Goodbye!

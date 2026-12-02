@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Life Planner</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">SLP</span><div><strong>Smart Life Planner</strong><small>Trips &amp; Budgets</small></div></div>
+      <nav id="nav" aria-label="Main navigation"></nav>
+      <div class="side-foot">
+        <div id="clock" class="clock"></div>
+        <button class="btn ghost light" id="exit-btn">Exit application</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Toggle navigation">&#9776;</button>
+        <h1 id="page-title">Dashboard</h1>
+        <div id="draft-pill" class="pill warn hidden">Unconfirmed trip changes</div>
+      </header>
+      <div id="banners"></div>
+      <section id="view" class="view" aria-live="polite"></section>
+    </main>
+  </div>
+  <div id="toasts" class="toasts" aria-live="assertive"></div>
+  <dialog id="modal"><form method="dialog" id="modal-form"></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
